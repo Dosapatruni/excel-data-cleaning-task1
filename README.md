@@ -1,4 +1,4 @@
-# 📊 Data Analyst Internship – Task 1: Data Cleaning and Preprocessing
+﻿# 📊 Data Analyst Internship – Task 1: Data Cleaning and Preprocessing
 
 **Tool Used:** Microsoft Excel  
 **Dataset Used:** `data_preprocessing_task.csv` (102 rows)  
@@ -46,45 +46,3 @@ To clean and preprocess a raw dataset by identifying and correcting:
    - Ensured `age` and `income` columns were set to **Number**.
    - Ensured `join_date` column was in **Date** format.
 
----
-
-## ✅ Final Deliverables
-
-| File Name                          | Description                         |
-|-----------------------------------|-------------------------------------|
-| `data_preprocessing_task.csv`     | Raw input data (before cleaning)    |
-| `data_preprocessing_task_cleaned.csv` | Cleaned and formatted dataset        |
-| `README.md`                       | Documentation of the cleaning steps |
-
----
-
-## 🙌 Learning Outcome
-This task helped me build hands-on experience in identifying and fixing real-world data issues using Excel. I gained confidence in:
-- Handling nulls, duplicates, and formatting errors
-- Using Excel’s data cleaning features
-- Preparing a dataset for analysis or visualization
-
----
-
-## 🔼 How to Upload on GitHub (Step-by-Step)
-
-1. **Go to [GitHub](https://github.com/)** and sign in.
-
-2. Click **"New repository"** (top-right).
-
-3. Fill the details:
-   - Repository name: `excel-data-cleaning-task1`
-   - Description: `Data Analyst Internship Task 1 – Data Cleaning in Excel`
-   - Check ✅ **"Add a README file"**
-   - Click **Create repository**
-
-4. **Upload your files:**
-   - On the repo page, click `Add file` → `Upload files`
-   - Drag and drop:
-     - `data_preprocessing_task.csv`
-     - `data_preprocessing_task_cleaned.csv`
-     - (Replace the existing README file with the one I gave you)
-   - Click **Commit changes**
-
-5. **Copy the repo URL** and paste it into the Google Form:  
-   🔗 [Submit Here](https://forms.gle/o2uMAByM719GzebC7)
