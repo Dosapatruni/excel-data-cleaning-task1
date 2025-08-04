@@ -1,0 +1,103 @@
+ID,Name,Age,Gender,Country,Join Date,Income
+1,Jane Doe,,F,South Korea,2021.12.31,60000.0
+2,David Miller,,Male,USA,,55000.0
+3,David Miller,58.0,F,RUSSIA,29-Mar-2022,62000.0
+4,John Smith,,m,Spain,06-18-2022,48000.0
+5,Jane Doe,44.0,m,china,2021.12.16,50000.0
+6,David Miller,,Female,RUSSIA,14-May-2022,
+7,Anna Ivanova,56.0,Female,USA,06-20-2022,48000.0
+8,Maria Garcia,,FEMALE,INDIA,08/03/2022,62000.0
+9,Anna Ivanova,,Female,,2022.04.20,55000.0
+10,Ali Khan,,FEMALE,RUSSIA,2022-02-26,55000.0
+11,John Smith,,FEMALE,India,2022.04.29,62000.0
+12,Maria Garcia,,f,Russia,2022.02.06,58000.0
+13,David Miller,,,china,09-Jan-2022,50000.0
+14,Jane Doe,23.0,M,Russia,23-Mar-2022,48000.0
+15,Carlos Reyes,,FEMALE,RUSSIA,2021.12.07,60000.0
+16,Jane Doe,,m,India,2022/01/14,48000.0
+17,Chen Wei,52.0,Female,Spain,13-Apr-2022,55000.0
+18,Ali Khan,43.0,Male,,2021-12-09,62000.0
+19,Chen Wei,35.0,F,,2021.12.26,50000.0
+20,Jane Doe,54.0,M,INDIA,01-16-2022,58000.0
+21,Laura Kim,47.0,F,Spain,2022.05.25,62000.0
+22,Sophia Lee,,Female,South Korea,2022-03-01,58000.0
+23,David Miller,34.0,Male,India,20/12/2021,48000.0
+24,John Smith,41.0,F,Spain,28-Jan-2022,55000.0
+25,Laura Kim,,F,INDIA,2022-01-22,48000.0
+26,Carlos Reyes,,,INDIA,2021.12.18,60000.0
+27,Jane Doe,,m,India,22-Jan-2022,50000.0
+28,Ali Khan,47.0,FEMALE,INDIA,2021/12/24,
+29,David Miller,26.0,Male,India,03/02/2022,50000.0
+30,Sophia Lee,50.0,,USA,2021/12/05,62000.0
+31,Sophia Lee,,f,Russia,2022-01-29,58000.0
+32,David Miller,,Male,USA,12-Apr-2022,55000.0
+33,John Smith,52.0,M,India,26/05/2022,50000.0
+34,Jane Doe,56.0,Male,,,60000.0
+35,Laura Kim,,FEMALE,South Korea,23/02/2022,62000.0
+36,Carlos Reyes,,f,china,2021-12-23,50000.0
+37,Laura Kim,56.0,Female,RUSSIA,10/02/2022,62000.0
+38,Jane Doe,,FEMALE,Russia,2022.04.23,62000.0
+39,Laura Kim,53.0,FEMALE,India,01-08-2022,48000.0
+40,Jane Doe,55.0,FEMALE,Spain,06-06-2022,55000.0
+41,Chen Wei,,FEMALE,USA,,50000.0
+42,Chen Wei,22.0,m,Russia,10/02/2022,60000.0
+43,Sophia Lee,,Male,India,,60000.0
+44,Ali Khan,54.0,m,,25/03/2022,48000.0
+45,Chen Wei,43.0,m,South Korea,2022-05-24,62000.0
+46,David Miller,46.0,F,Russia,2022/01/19,48000.0
+47,Ali Khan,,F,Spain,2022-06-02,50000.0
+48,John Smith,50.0,F,INDIA,01/02/2022,48000.0
+49,Maria Garcia,,FEMALE,India,02-14-2022,60000.0
+50,David Miller,,Male,India,09/02/2022,58000.0
+51,Chen Wei,22.0,,china,2022/02/23,58000.0
+52,David Miller,,F,Spain,,50000.0
+53,John Smith,53.0,m,usa,,60000.0
+54,Anna Ivanova,,Female,Spain,2022/05/24,62000.0
+55,Carlos Reyes,38.0,F,usa,2022.03.12,60000.0
+56,Ali Khan,,,RUSSIA,02-20-2022,55000.0
+57,Carlos Reyes,,f,INDIA,28-Jan-2022,50000.0
+58,Ali Khan,,m,India,15/06/2022,60000.0
+59,Chen Wei,34.0,M,USA,,50000.0
+60,Laura Kim,,,,2022/06/01,50000.0
+61,Carlos Reyes,35.0,Male,India,30/01/2022,
+62,David Miller,49.0,F,India,2022.04.02,58000.0
+63,David Miller,,f,,2022/04/13,
+64,David Miller,48.0,f,INDIA,2022.02.06,62000.0
+65,David Miller,51.0,FEMALE,INDIA,,62000.0
+66,Maria Garcia,,m,RUSSIA,,55000.0
+67,Maria Garcia,44.0,F,India,27-Feb-2022,50000.0
+68,Carlos Reyes,23.0,,usa,2022.05.03,48000.0
+69,Laura Kim,,Male,china,2022/03/14,58000.0
+70,David Miller,58.0,f,South Korea,2022-04-08,50000.0
+71,Anna Ivanova,45.0,f,Russia,2022-04-20,50000.0
+72,Laura Kim,56.0,Female,usa,02/04/2022,48000.0
+73,Chen Wei,,F,INDIA,2022/06/17,62000.0
+74,Carlos Reyes,36.0,f,USA,12-18-2021,55000.0
+75,Jane Doe,22.0,F,South Korea,13/05/2022,55000.0
+76,Ali Khan,50.0,F,INDIA,06-19-2022,55000.0
+77,Laura Kim,58.0,M,Spain,12-11-2021,58000.0
+78,Carlos Reyes,45.0,Female,,14/05/2022,48000.0
+79,Chen Wei,58.0,Male,china,05-23-2022,48000.0
+80,David Miller,41.0,,INDIA,2022.03.07,
+81,Sophia Lee,,M,RUSSIA,12-Feb-2022,
+82,David Miller,,,,2022-02-05,62000.0
+83,Sophia Lee,,,china,,
+84,Anna Ivanova,,F,china,03-02-2022,58000.0
+85,Chen Wei,55.0,F,India,2022/03/19,58000.0
+86,Maria Garcia,,f,USA,,55000.0
+87,Carlos Reyes,,m,INDIA,2022/03/03,60000.0
+88,David Miller,,f,Spain,2022-02-02,60000.0
+89,Maria Garcia,40.0,M,South Korea,04-07-2022,60000.0
+90,Laura Kim,,Female,South Korea,07/03/2022,62000.0
+91,John Smith,54.0,FEMALE,USA,04-25-2022,60000.0
+92,Ali Khan,,Female,USA,2022/04/04,50000.0
+93,Anna Ivanova,31.0,FEMALE,INDIA,2021/12/21,50000.0
+94,Jane Doe,56.0,M,Russia,2022-02-20,55000.0
+95,Jane Doe,,F,RUSSIA,03-28-2022,
+96,Laura Kim,,Male,,30/12/2021,60000.0
+97,Maria Garcia,36.0,M,South Korea,24/12/2021,48000.0
+98,Carlos Reyes,,FEMALE,USA,06-03-2022,60000.0
+99,Sophia Lee,24.0,FEMALE,,2022/01/24,48000.0
+100,David Miller,34.0,FEMALE,Russia,,55000.0
+6,David Miller,,Female,RUSSIA,14-May-2022,
+11,John Smith,,FEMALE,India,2022.04.29,62000.0

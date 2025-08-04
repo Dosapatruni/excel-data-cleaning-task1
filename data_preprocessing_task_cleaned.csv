@@ -1,0 +1,101 @@
+id,name,age,gender,country,join_date,income
+1,Jane Doe,44.09615384615385,Female,South Korea,31-12-2021,60000.0
+2,David Miller,44.09615384615385,Male,Usa,,55000.0
+3,David Miller,58.0,Female,Russia,29-03-2022,62000.0
+4,John Smith,44.09615384615385,Male,Spain,18-06-2022,48000.0
+5,Jane Doe,44.0,Male,China,16-12-2021,50000.0
+6,David Miller,44.09615384615385,Female,Russia,14-05-2022,55000.0
+7,Anna Ivanova,56.0,Female,Usa,20-06-2022,48000.0
+8,Maria Garcia,44.09615384615385,Female,India,08-03-2022,62000.0
+9,Anna Ivanova,44.09615384615385,Female,,20-04-2022,55000.0
+10,Ali Khan,44.09615384615385,Female,Russia,26-02-2022,55000.0
+11,John Smith,44.09615384615385,Female,India,29-04-2022,62000.0
+12,Maria Garcia,44.09615384615385,Female,Russia,06-02-2022,58000.0
+13,David Miller,44.09615384615385,,China,09-01-2022,50000.0
+14,Jane Doe,23.0,Male,Russia,23-03-2022,48000.0
+15,Carlos Reyes,44.09615384615385,Female,Russia,07-12-2021,60000.0
+16,Jane Doe,44.09615384615385,Male,India,14-01-2022,48000.0
+17,Chen Wei,52.0,Female,Spain,13-04-2022,55000.0
+18,Ali Khan,43.0,Male,,09-12-2021,62000.0
+19,Chen Wei,35.0,Female,,26-12-2021,50000.0
+20,Jane Doe,54.0,Male,India,16-01-2022,58000.0
+21,Laura Kim,47.0,Female,Spain,25-05-2022,62000.0
+22,Sophia Lee,44.09615384615385,Female,South Korea,01-03-2022,58000.0
+23,David Miller,34.0,Male,India,20-12-2021,48000.0
+24,John Smith,41.0,Female,Spain,28-01-2022,55000.0
+25,Laura Kim,44.09615384615385,Female,India,22-01-2022,48000.0
+26,Carlos Reyes,44.09615384615385,,India,18-12-2021,60000.0
+27,Jane Doe,44.09615384615385,Male,India,22-01-2022,50000.0
+28,Ali Khan,47.0,Female,India,24-12-2021,55000.0
+29,David Miller,26.0,Male,India,03-02-2022,50000.0
+30,Sophia Lee,50.0,,Usa,05-12-2021,62000.0
+31,Sophia Lee,44.09615384615385,Female,Russia,29-01-2022,58000.0
+32,David Miller,44.09615384615385,Male,Usa,12-04-2022,55000.0
+33,John Smith,52.0,Male,India,26-05-2022,50000.0
+34,Jane Doe,56.0,Male,,,60000.0
+35,Laura Kim,44.09615384615385,Female,South Korea,23-02-2022,62000.0
+36,Carlos Reyes,44.09615384615385,Female,China,23-12-2021,50000.0
+37,Laura Kim,56.0,Female,Russia,10-02-2022,62000.0
+38,Jane Doe,44.09615384615385,Female,Russia,23-04-2022,62000.0
+39,Laura Kim,53.0,Female,India,08-01-2022,48000.0
+40,Jane Doe,55.0,Female,Spain,06-06-2022,55000.0
+41,Chen Wei,44.09615384615385,Female,Usa,,50000.0
+42,Chen Wei,22.0,Male,Russia,10-02-2022,60000.0
+43,Sophia Lee,44.09615384615385,Male,India,,60000.0
+44,Ali Khan,54.0,Male,,25-03-2022,48000.0
+45,Chen Wei,43.0,Male,South Korea,24-05-2022,62000.0
+46,David Miller,46.0,Female,Russia,19-01-2022,48000.0
+47,Ali Khan,44.09615384615385,Female,Spain,02-06-2022,50000.0
+48,John Smith,50.0,Female,India,01-02-2022,48000.0
+49,Maria Garcia,44.09615384615385,Female,India,14-02-2022,60000.0
+50,David Miller,44.09615384615385,Male,India,09-02-2022,58000.0
+51,Chen Wei,22.0,,China,23-02-2022,58000.0
+52,David Miller,44.09615384615385,Female,Spain,,50000.0
+53,John Smith,53.0,Male,Usa,,60000.0
+54,Anna Ivanova,44.09615384615385,Female,Spain,24-05-2022,62000.0
+55,Carlos Reyes,38.0,Female,Usa,12-03-2022,60000.0
+56,Ali Khan,44.09615384615385,,Russia,20-02-2022,55000.0
+57,Carlos Reyes,44.09615384615385,Female,India,28-01-2022,50000.0
+58,Ali Khan,44.09615384615385,Male,India,15-06-2022,60000.0
+59,Chen Wei,34.0,Male,Usa,,50000.0
+60,Laura Kim,44.09615384615385,,,01-06-2022,50000.0
+61,Carlos Reyes,35.0,Male,India,30-01-2022,55000.0
+62,David Miller,49.0,Female,India,02-04-2022,58000.0
+63,David Miller,44.09615384615385,Female,,13-04-2022,55000.0
+64,David Miller,48.0,Female,India,06-02-2022,62000.0
+65,David Miller,51.0,Female,India,,62000.0
+66,Maria Garcia,44.09615384615385,Male,Russia,,55000.0
+67,Maria Garcia,44.0,Female,India,27-02-2022,50000.0
+68,Carlos Reyes,23.0,,Usa,03-05-2022,48000.0
+69,Laura Kim,44.09615384615385,Male,China,14-03-2022,58000.0
+70,David Miller,58.0,Female,South Korea,08-04-2022,50000.0
+71,Anna Ivanova,45.0,Female,Russia,20-04-2022,50000.0
+72,Laura Kim,56.0,Female,Usa,02-04-2022,48000.0
+73,Chen Wei,44.09615384615385,Female,India,17-06-2022,62000.0
+74,Carlos Reyes,36.0,Female,Usa,18-12-2021,55000.0
+75,Jane Doe,22.0,Female,South Korea,13-05-2022,55000.0
+76,Ali Khan,50.0,Female,India,19-06-2022,55000.0
+77,Laura Kim,58.0,Male,Spain,11-12-2021,58000.0
+78,Carlos Reyes,45.0,Female,,14-05-2022,48000.0
+79,Chen Wei,58.0,Male,China,23-05-2022,48000.0
+80,David Miller,41.0,,India,07-03-2022,55000.0
+81,Sophia Lee,44.09615384615385,Male,Russia,12-02-2022,55000.0
+82,David Miller,44.09615384615385,,,05-02-2022,62000.0
+83,Sophia Lee,44.09615384615385,,China,,55000.0
+84,Anna Ivanova,44.09615384615385,Female,China,02-03-2022,58000.0
+85,Chen Wei,55.0,Female,India,19-03-2022,58000.0
+86,Maria Garcia,44.09615384615385,Female,Usa,,55000.0
+87,Carlos Reyes,44.09615384615385,Male,India,03-03-2022,60000.0
+88,David Miller,44.09615384615385,Female,Spain,02-02-2022,60000.0
+89,Maria Garcia,40.0,Male,South Korea,07-04-2022,60000.0
+90,Laura Kim,44.09615384615385,Female,South Korea,07-03-2022,62000.0
+91,John Smith,54.0,Female,Usa,25-04-2022,60000.0
+92,Ali Khan,44.09615384615385,Female,Usa,04-04-2022,50000.0
+93,Anna Ivanova,31.0,Female,India,21-12-2021,50000.0
+94,Jane Doe,56.0,Male,Russia,20-02-2022,55000.0
+95,Jane Doe,44.09615384615385,Female,Russia,28-03-2022,55000.0
+96,Laura Kim,44.09615384615385,Male,,30-12-2021,60000.0
+97,Maria Garcia,36.0,Male,South Korea,24-12-2021,48000.0
+98,Carlos Reyes,44.09615384615385,Female,Usa,03-06-2022,60000.0
+99,Sophia Lee,24.0,Female,,24-01-2022,48000.0
+100,David Miller,34.0,Female,Russia,,55000.0
